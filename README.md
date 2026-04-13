@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Hariharan M 👋
+💻 Software Developer
 
-<!--
-**hariharanm939-cmd/hariharanm939-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Chennai, India  
+💻 Software Developer | B.Tech IT Graduate  
 
-Here are some ideas to get you started:
+🚀 Building real-world applications focused on performance, usability, and impactful user experiences  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Focused on frontend development, UI/UX, and building scalable web applications
+
+---
+
+## 🔧 Tech Stack
+- JavaScript  
+- React.js  
+- HTML5 & CSS3  
+- Git & GitHub  
+
+---
+
+## 📂 Projects
+
+### 🦷 Smile Craft Dental Clinic Website
+Developed a responsive dental clinic website as part of a team using React.js, featuring clean UI, appointment booking, and SEO & performance optimization.  
+
+### 📚 Zaptude – Aptitude Learning Platform (Ongoing Project)
+Developing an aptitude platform with structured question systems and currently developing its mobile application version with a focus on usability and performance.  
+
+---
+
+## 📫 Open to Opportunities
+Actively seeking Software Developer opportunities to contribute, learn, and build impactful solutions in a professional environment.
