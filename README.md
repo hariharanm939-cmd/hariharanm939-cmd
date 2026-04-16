@@ -51,3 +51,9 @@ Designed and developed a task management application with core CRUD functionalit
 ## Availability
 
 Actively seeking Software Developer opportunities to contribute to impactful projects, collaborate within dynamic teams, and further strengthen technical expertise in a professional environment.
+
+
+## 🔗 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/hariharan-m-software-developer/
+- GitHub: https://github.com/hariharanm939-cmd
