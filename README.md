@@ -5,7 +5,7 @@ Chennai, India
 
 ---
 
-## Profile Summary
+## Executive Summary
 
 Software Developer with a strong foundation in building scalable, user-centric applications across web and mobile platforms. Experienced in delivering real-world solutions with a focus on performance optimization, clean architecture, and intuitive user experience.
 
